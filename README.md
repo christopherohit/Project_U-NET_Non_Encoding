@@ -1,4 +1,4 @@
-# Project_U-NET_Non_Encoding
+# unet-lung-segmentation
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -9,6 +9,29 @@
 </p>
 
 CT lung segmentation data preprocessing, synchronized Keras augmentation/batch generation, and OpenCV mask-overlay visualization utilities supporting U-Net training workflows.
+
+![Attention U-Net Chest CT Segmentation](assets/teaser-covid-unet.jpg)
+
+---
+
+## Award & Publication
+
+- **Best Paper Award — S.O.M.E.T Conference 2022**: Improved Attention U-Net model for COVID-19 lesion segmentation on chest CT imaging achieving `99.61%` accuracy and `80.43%` precision.
+- **Paper**: *"Segmentation on Chest CT Imaging in COVID-19 Based on the Improvement Attention U-Net Model"*, *SOMET 2022 (IOS Press FAIA Vol. 355)*, pp. 596–606 · [DOI: 10.3233/FAIA220288](https://doi.org/10.3233/FAIA220288)
+
+```bibtex
+@inproceedings{huynh2022segmentation,
+  title={Segmentation on Chest CT Imaging in COVID-19 Based on the Improvement Attention U-Net Model},
+  author={Huynh, Nhan and others},
+  booktitle={New Trends in Intelligent Software Methodologies, Tools and Techniques (SOMET 2022)},
+  series={Frontiers in Artificial Intelligence and Applications},
+  volume={355},
+  pages={596--606},
+  year={2022},
+  publisher={IOS Press},
+  doi={10.3233/FAIA220288}
+}
+```
 
 ---
 
@@ -38,7 +61,7 @@ flowchart LR
 ## Repository Structure
 
 ```text
-Project_U-NET_Non_Encoding/
+unet-lung-segmentation/
 ├── src/
 │   ├── preprocess_data.py   # Directory helpers, CT Lung paths, and adjust_data() normalization
 │   ├── generator.py         # Paired Keras ImageDataGenerator for images and masks
